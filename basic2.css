@@ -1,0 +1,8 @@
+#CSS Box Model 
+<div class = "box"> CSS Box Model</div>
+.box{
+    width:300px;
+    padding:150px;
+    border: 5px solid black;
+    margin:20px;     
+}

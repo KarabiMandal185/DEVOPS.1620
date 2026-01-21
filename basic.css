@@ -1,0 +1,14 @@
+
+body {
+    font-family:Arial;
+}
+h1{
+    color:blue;
+}
+.info{
+    color:green;
+    font-size: 18px;
+}
+#highlight{
+    background-color: yellow;
+}
